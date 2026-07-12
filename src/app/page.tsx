@@ -4,7 +4,6 @@ import Problems from "@/components/Problems";
 import WorksForYou from "@/components/WorksForYou";
 import Pricing from "@/components/Pricing";
 import WhatYouPay from "@/components/WhatYouPay";
-import Steps from "@/components/Steps";
 import Comparison from "@/components/Comparison";
 import Realisations from "@/components/Realisations";
 import Faq from "@/components/Faq";
@@ -34,9 +33,6 @@ export default function Home() {
       />
       <Hero />
       <Reveal>
-        <JourneyMap />
-      </Reveal>
-      <Reveal>
         <Problems />
       </Reveal>
       <Reveal>
@@ -49,7 +45,7 @@ export default function Home() {
         <WhatYouPay />
       </Reveal>
       <Reveal>
-        <Steps />
+        <JourneyMap />
       </Reveal>
       <Reveal>
         <Realisations />

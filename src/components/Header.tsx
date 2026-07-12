@@ -1,10 +1,12 @@
 import Link from "next/link";
 import TiltCard from "@/components/TiltCard";
+import HeaderGlow from "@/components/HeaderGlow";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-hairline bg-ink/85 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    <header className="sticky top-0 z-50 overflow-hidden border-b border-hairline bg-ink/80 backdrop-blur-md">
+      <HeaderGlow />
+      <div className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <TiltCard max={14} lift={10} className="rounded-lg">
           <Link href="/" className="flex items-center gap-2 font-display text-lg font-semibold tracking-tight text-paper">
             <span className="inline-block h-2 w-2 rounded-full bg-signal pulse-dot" aria-hidden="true" />
