@@ -19,15 +19,7 @@ export default function Hero() {
         >
           Votre site pro,
           <br />
-          dessiné et livré{" "}
-          <span
-            className="bg-clip-text text-transparent"
-            style={{
-              backgroundImage: "linear-gradient(90deg, var(--color-blueprint-soft), var(--color-signal))",
-            }}
-          >
-            en 7 jours.
-          </span>
+          dessiné et livré en 7 jours.
         </h1>
 
         <p
