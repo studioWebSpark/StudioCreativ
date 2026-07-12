@@ -32,11 +32,7 @@ export default function Faq() {
     <section id="faq" className="border-b border-hairline bg-panel/40">
       <div className="mx-auto max-w-3xl px-6 py-24">
         <div className="text-center">
-          <div className="flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-signal">
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-            §06 — FAQ
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-          </div>
+          <span className="text-sm font-semibold uppercase tracking-widest text-signal">FAQ</span>
           <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
             Questions fréquentes
           </h2>
@@ -55,7 +51,7 @@ export default function Faq() {
                 >
                   {item.q}
                   <span
-                    className={`shrink-0 font-mono text-lg text-signal transition-transform ${
+                    className={`shrink-0 text-lg text-signal transition-transform ${
                       isOpen ? "rotate-45" : ""
                     }`}
                     aria-hidden="true"

@@ -22,7 +22,7 @@ export default function Problems() {
   return (
     <section className="border-b border-hairline">
       <div className="mx-auto max-w-6xl px-6 py-20">
-        <div className="grid gap-px overflow-hidden rounded-sm border border-hairline bg-hairline sm:grid-cols-3">
+        <div className="grid gap-px overflow-hidden rounded-2xl border border-hairline bg-hairline sm:grid-cols-3">
           {problems.map((p) => (
             <TiltCard key={p.title} max={5} className="bg-ink p-8">
               <span className="text-2xl">{p.icon}</span>

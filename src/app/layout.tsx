@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
-import CursorLayer from "@/components/CursorLayer";
-import ScrollRuler from "@/components/ScrollRuler";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -38,8 +36,6 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-ink text-paper font-body">
-        <CursorLayer />
-        <ScrollRuler />
         {children}
       </body>
     </html>

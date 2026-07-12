@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-ink: #191510;
-  --color-panel: #221c16;
-  --color-panel-2: #2b241c;
+  --color-ink: #141413;
+  --color-panel: #1c1b19;
+  --color-panel-2: #242220;
   --color-blueprint: #d97757;
   --color-blueprint-soft: #e8a184;
-  --color-blueprint-dim: #5a3626;
-  --color-signal: #f0b429;
-  --color-signal-soft: #f5c85c;
-  --color-paper: #f5f1ea;
-  --color-muted: #a89a89;
-  --color-hairline: rgba(245, 241, 234, 0.1);
+  --color-blueprint-dim: #5c3527;
+  --color-signal: #d97757;
+  --color-signal-soft: #e8a184;
+  --color-paper: #faf9f5;
+  --color-muted: #b0aea5;
+  --color-hairline: rgba(250, 249, 245, 0.09);
 }
 
 @theme inline {
@@ -47,36 +47,8 @@ body {
   outline-offset: 3px;
 }
 
-/* Drafting-paper grid, used as a background layer */
-.blueprint-grid {
-  background-image:
-    linear-gradient(var(--color-hairline) 1px, transparent 1px),
-    linear-gradient(90deg, var(--color-hairline) 1px, transparent 1px);
-  background-size: 32px 32px;
-}
-
-.blueprint-grid-fine {
-  background-image:
-    linear-gradient(rgba(245, 241, 234, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(245, 241, 234, 0.045) 1px, transparent 1px);
-  background-size: 8px 8px;
-}
-
-/* Self-drawing trace line, used on hero frame */
-.trace-path {
-  stroke-dasharray: 2000;
-  stroke-dashoffset: 2000;
-  animation: draw 2.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
-}
-
-.trace-path-delay {
-  animation-delay: 0.3s;
-}
-
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 .fade-up {
@@ -109,10 +81,6 @@ body {
   }
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 /* Scroll-triggered section reveal */
 .reveal-hidden {
   opacity: 0;
@@ -127,76 +95,54 @@ html {
     transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Custom drafting-cursor: crosshair + live coordinates, desktop only */
-.custom-cursor-layer {
-  display: none;
-}
-
-body.custom-cursor-active {
-  cursor: none;
-}
-
-body.custom-cursor-active a,
-body.custom-cursor-active button {
-  cursor: none;
-}
-
-body.custom-cursor-active .custom-cursor-layer {
-  display: block;
-}
-
-.cursor-glow {
-  position: fixed;
-  inset: 0;
-  background: radial-gradient(
-    360px circle at var(--gx, 50%) var(--gy, 50%),
-    rgba(217, 119, 87, 0.12),
-    transparent 70%
-  );
-  transition: opacity 0.3s ease;
-}
-
-.cursor-line-h {
-  position: fixed;
-  left: 0;
-  right: 0;
-  top: 0;
-  height: 1px;
-  background: rgba(232, 161, 132, 0.18);
-  will-change: transform;
-}
-
-.cursor-line-v {
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 1px;
-  background: rgba(232, 161, 132, 0.18);
-  will-change: transform;
-}
-
-.cursor-dot {
-  position: fixed;
-  top: -4px;
-  left: -4px;
-  width: 8px;
-  height: 8px;
+/* Soft drifting gradient orbs, used behind the hero */
+.orb {
+  position: absolute;
   border-radius: 9999px;
-  background: var(--color-signal);
+  filter: blur(60px);
   will-change: transform;
 }
 
-.cursor-label {
-  position: fixed;
-  top: 0;
-  left: 0;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.05em;
-  color: var(--color-blueprint-soft);
-  white-space: nowrap;
-  will-change: transform;
+@keyframes drift-a {
+  0%,
+  100% {
+    transform: translate(-4%, -6%) scale(1);
+  }
+  50% {
+    transform: translate(6%, 4%) scale(1.12);
+  }
+}
+
+@keyframes drift-b {
+  0%,
+  100% {
+    transform: translate(5%, 3%) scale(1.05);
+  }
+  50% {
+    transform: translate(-6%, -4%) scale(0.95);
+  }
+}
+
+@keyframes drift-c {
+  0%,
+  100% {
+    transform: translate(0%, 5%) scale(1);
+  }
+  50% {
+    transform: translate(3%, -6%) scale(1.08);
+  }
+}
+
+.orb-a {
+  animation: drift-a 22s ease-in-out infinite;
+}
+
+.orb-b {
+  animation: drift-b 26s ease-in-out infinite;
+}
+
+.orb-c {
+  animation: drift-c 19s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -204,12 +150,13 @@ body.custom-cursor-active .custom-cursor-layer {
     scroll-behavior: auto;
   }
 
-  .trace-path,
   .fade-up,
-  .pulse-dot {
+  .pulse-dot,
+  .orb-a,
+  .orb-b,
+  .orb-c {
     animation: none !important;
     opacity: 1 !important;
-    stroke-dashoffset: 0 !important;
     transform: none !important;
   }
 

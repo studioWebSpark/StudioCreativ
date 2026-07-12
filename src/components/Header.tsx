@@ -6,7 +6,7 @@ export default function Header() {
           <span className="inline-block h-2 w-2 rounded-full bg-signal pulse-dot" aria-hidden="true" />
           StudioCreativ
         </a>
-        <nav className="hidden items-center gap-8 font-mono text-xs uppercase tracking-widest text-muted md:flex">
+        <nav className="hidden items-center gap-8 text-sm font-medium text-muted md:flex">
           <a href="#offres" className="transition hover:text-paper">
             Offres
           </a>
@@ -22,7 +22,7 @@ export default function Header() {
         </nav>
         <a
           href="#contact"
-          className="rounded-sm border border-signal/60 px-4 py-2 font-mono text-xs uppercase tracking-widest text-signal transition hover:bg-signal hover:text-ink"
+          className="rounded-full border border-signal/60 px-4 py-2 text-sm font-semibold text-signal transition hover:bg-signal hover:text-ink"
         >
           Démarrer
         </a>

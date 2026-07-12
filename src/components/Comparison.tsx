@@ -36,11 +36,7 @@ export default function Comparison() {
     <section id="comparatif" className="border-b border-hairline bg-panel/40">
       <div className="mx-auto max-w-6xl px-6 py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <div className="flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-signal">
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-            §04 — COMPARATIF
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-          </div>
+          <span className="text-sm font-semibold uppercase tracking-widest text-signal">Comparatif</span>
           <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
             Pourquoi StudioCreativ plutôt qu&apos;une autre solution ?
           </h2>
@@ -49,11 +45,11 @@ export default function Comparison() {
           </p>
         </div>
 
-        <div className="mt-12 overflow-x-auto rounded-sm border border-hairline">
+        <div className="mt-12 overflow-x-auto rounded-2xl border border-hairline">
           <table className="w-full min-w-[720px] border-collapse text-left text-sm">
             <thead>
               <tr className="border-b border-hairline">
-                <th className="p-4 font-mono text-xs uppercase tracking-widest text-muted">Critère</th>
+                <th className="p-4 text-xs uppercase tracking-widest text-muted">Critère</th>
                 {columns.map((c, i) => (
                   <th
                     key={c}

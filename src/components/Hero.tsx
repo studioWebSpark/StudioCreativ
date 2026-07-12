@@ -1,22 +1,14 @@
 import MagneticLink from "@/components/MagneticLink";
 import CountUp from "@/components/CountUp";
-import ShaderHero from "@/components/ShaderHero";
+import GradientOrbs from "@/components/GradientOrbs";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden border-b border-hairline">
-      <ShaderHero className="pointer-events-none absolute inset-0 h-full w-full" />
-      <div
-        className="pointer-events-none absolute inset-0"
-        style={{
-          background:
-            "linear-gradient(180deg, rgba(25,21,16,0.35) 0%, rgba(25,21,16,0.55) 55%, rgba(25,21,16,0.92) 100%)",
-        }}
-        aria-hidden="true"
-      />
+    <section id="top" className="relative overflow-hidden border-b border-hairline bg-ink">
+      <GradientOrbs className="pointer-events-none absolute inset-0 h-full w-full" />
 
       <div className="relative mx-auto max-w-3xl px-6 py-24 text-center md:py-32">
-        <div className="fade-up mb-8 inline-flex items-center gap-2 rounded-full border border-hairline bg-ink/50 px-4 py-1.5 font-mono text-[11px] uppercase tracking-widest text-muted backdrop-blur">
+        <div className="fade-up mb-8 inline-flex items-center gap-2 rounded-full border border-hairline bg-panel/70 px-4 py-1.5 text-[11px] font-medium uppercase tracking-widest text-muted backdrop-blur">
           <span className="h-1.5 w-1.5 rounded-full bg-signal pulse-dot" aria-hidden="true" />
           1 place disponible ce mois
         </div>
@@ -51,19 +43,19 @@ export default function Hero() {
         >
           <MagneticLink
             href="#contact"
-            className="rounded-full bg-signal px-7 py-3.5 text-center font-mono text-sm font-medium uppercase tracking-wider text-ink transition-colors hover:bg-signal-soft"
+            className="rounded-full bg-signal px-7 py-3.5 text-center font-display text-sm font-semibold text-ink transition-colors hover:bg-signal-soft"
           >
             Démarrer mon projet
           </MagneticLink>
           <MagneticLink
             href="#contact"
-            className="rounded-full border border-hairline bg-ink/40 px-7 py-3.5 text-center font-mono text-sm uppercase tracking-wider text-paper backdrop-blur transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
+            className="rounded-full border border-hairline bg-panel/60 px-7 py-3.5 text-center font-display text-sm font-semibold text-paper backdrop-blur transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
           >
             Réserver un appel — 2h
           </MagneticLink>
         </div>
 
-        <p className="fade-up mt-5 font-mono text-xs text-muted" style={{ animationDelay: "0.3s" }}>
+        <p className="fade-up mt-5 text-xs text-muted" style={{ animationDelay: "0.3s" }}>
           Sans engagement après 6 mois · Le code vous appartient
         </p>
 
@@ -72,19 +64,19 @@ export default function Hero() {
           style={{ animationDelay: "0.36s" }}
         >
           <div>
-            <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Délai</dt>
+            <dt className="text-[11px] uppercase tracking-widest text-muted">Délai</dt>
             <dd className="mt-1 font-display text-2xl font-semibold text-paper">
               <CountUp value="7" /> jours
             </dd>
           </div>
           <div>
-            <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Engagement</dt>
+            <dt className="text-[11px] uppercase tracking-widest text-muted">Engagement</dt>
             <dd className="mt-1 font-display text-2xl font-semibold text-paper">
               <CountUp value="6" /> mois
             </dd>
           </div>
           <div>
-            <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Propriété</dt>
+            <dt className="text-[11px] uppercase tracking-widest text-muted">Propriété</dt>
             <dd className="mt-1 font-display text-2xl font-semibold text-paper">
               <CountUp value="100%" />
             </dd>

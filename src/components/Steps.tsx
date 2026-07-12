@@ -24,11 +24,7 @@ export default function Steps() {
     <section className="border-b border-hairline">
       <div className="mx-auto max-w-6xl px-6 py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <div className="flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-signal">
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-            §03 — PROCESS
-            <span className="h-px w-6 bg-signal/60" aria-hidden="true" />
-          </div>
+          <span className="text-sm font-semibold uppercase tracking-widest text-signal">Process</span>
           <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight text-paper sm:text-4xl">
             Simple comme bonjour
           </h2>
@@ -41,13 +37,11 @@ export default function Steps() {
           />
           {steps.map((s) => (
             <div key={s.n} className="relative bg-ink">
-              <div className="flex items-center gap-3">
-                <span className="font-mono text-xs text-signal">ÉTAPE {s.n}</span>
-              </div>
-              <div className="mt-4 flex h-12 w-12 items-center justify-center rounded-sm border border-hairline bg-panel text-xl">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-hairline bg-panel text-xl">
                 {s.icon}
               </div>
-              <h3 className="mt-4 font-display text-lg font-semibold text-paper">{s.title}</h3>
+              <span className="mt-4 block text-sm font-semibold text-signal">{s.n}</span>
+              <h3 className="mt-1 font-display text-lg font-semibold text-paper">{s.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">{s.body}</p>
             </div>
           ))}
