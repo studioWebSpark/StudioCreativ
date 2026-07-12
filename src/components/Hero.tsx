@@ -1,4 +1,5 @@
 import MagneticLink from "@/components/MagneticLink";
+import CountUp from "@/components/CountUp";
 
 export default function Hero() {
   return (
@@ -54,15 +55,21 @@ export default function Hero() {
           <dl className="fade-up mt-14 grid max-w-md grid-cols-3 gap-6 border-t border-hairline pt-8" style={{ animationDelay: "0.36s" }}>
             <div>
               <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Délai</dt>
-              <dd className="mt-1 font-display text-2xl font-semibold text-paper">7 jours</dd>
+              <dd className="mt-1 font-display text-2xl font-semibold text-paper">
+                <CountUp value="7" /> jours
+              </dd>
             </div>
             <div>
               <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Engagement</dt>
-              <dd className="mt-1 font-display text-2xl font-semibold text-paper">6 mois</dd>
+              <dd className="mt-1 font-display text-2xl font-semibold text-paper">
+                <CountUp value="6" /> mois
+              </dd>
             </div>
             <div>
               <dt className="font-mono text-[11px] uppercase tracking-widest text-muted">Propriété</dt>
-              <dd className="mt-1 font-display text-2xl font-semibold text-paper">100%</dd>
+              <dd className="mt-1 font-display text-2xl font-semibold text-paper">
+                <CountUp value="100%" />
+              </dd>
             </div>
           </dl>
         </div>

@@ -1,5 +1,6 @@
 import MagneticLink from "@/components/MagneticLink";
 import TiltCard from "@/components/TiltCard";
+import CountUp from "@/components/CountUp";
 
 const plans = [
   {
@@ -82,11 +83,11 @@ export default function Pricing() {
               )}
               <h3 className="font-display text-xl font-semibold text-paper">{plan.name}</h3>
               <div className="mt-4 flex items-baseline gap-2">
-                <span className="font-mono text-3xl font-medium text-paper">{plan.setup}</span>
+                <CountUp value={plan.setup} className="font-mono text-3xl font-medium text-paper" />
                 <span className="text-sm text-muted">création</span>
               </div>
               <div className="mt-1 flex items-baseline gap-2">
-                <span className="font-mono text-lg text-blueprint-soft">{plan.monthly}</span>
+                <CountUp value={plan.monthly} className="font-mono text-lg text-blueprint-soft" />
                 <span className="text-sm text-muted">/mois</span>
               </div>
 
