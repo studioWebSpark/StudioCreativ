@@ -1,3 +1,6 @@
+import MagneticLink from "@/components/MagneticLink";
+import TiltCard from "@/components/TiltCard";
+
 const plans = [
   {
     name: "Starter",
@@ -63,8 +66,9 @@ export default function Pricing() {
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
           {plans.map((plan) => (
-            <div
+            <TiltCard
               key={plan.name}
+              max={4}
               className={`relative flex flex-col rounded-sm border p-8 ${
                 plan.popular
                   ? "border-signal bg-panel-2"
@@ -99,20 +103,21 @@ export default function Pricing() {
                 Mensualité inclut&nbsp;: hébergement &amp; support
               </p>
 
-              <a
+              <MagneticLink
                 href="#contact"
-                className={`mt-6 rounded-sm px-5 py-3 text-center font-mono text-sm uppercase tracking-wider transition ${
+                strength={0.2}
+                className={`mt-6 w-full rounded-sm px-5 py-3 text-center font-mono text-sm uppercase tracking-wider transition-colors ${
                   plan.popular
                     ? "bg-signal text-ink hover:bg-signal-soft"
                     : "border border-hairline text-paper hover:border-blueprint-soft hover:text-blueprint-soft"
                 }`}
               >
                 Démarrer avec {plan.name}
-              </a>
+              </MagneticLink>
               <p className="mt-3 text-center font-mono text-[11px] text-muted">
                 Engagement 6 mois · TVA non applicable
               </p>
-            </div>
+            </TiltCard>
           ))}
         </div>
       </div>

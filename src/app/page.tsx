@@ -10,6 +10,7 @@ import Realisations from "@/components/Realisations";
 import Faq from "@/components/Faq";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 
 export default function Home() {
   return (
@@ -17,15 +18,33 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <Problems />
-        <WorksForYou />
-        <Pricing />
-        <WhatYouPay />
-        <Steps />
-        <Comparison />
-        <Realisations />
-        <Faq />
-        <FinalCta />
+        <Reveal>
+          <Problems />
+        </Reveal>
+        <Reveal>
+          <WorksForYou />
+        </Reveal>
+        <Reveal>
+          <Pricing />
+        </Reveal>
+        <Reveal>
+          <WhatYouPay />
+        </Reveal>
+        <Reveal>
+          <Steps />
+        </Reveal>
+        <Reveal>
+          <Comparison />
+        </Reveal>
+        <Reveal>
+          <Realisations />
+        </Reveal>
+        <Reveal>
+          <Faq />
+        </Reveal>
+        <Reveal>
+          <FinalCta />
+        </Reveal>
       </main>
       <Footer />
     </>

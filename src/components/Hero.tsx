@@ -1,3 +1,5 @@
+import MagneticLink from "@/components/MagneticLink";
+
 export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden border-b border-hairline">
@@ -31,18 +33,18 @@ export default function Hero() {
           </p>
 
           <div className="fade-up mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "0.24s" }}>
-            <a
+            <MagneticLink
               href="#contact"
-              className="rounded-sm bg-signal px-6 py-3.5 text-center font-mono text-sm font-medium uppercase tracking-wider text-ink transition hover:bg-signal-soft"
+              className="rounded-sm bg-signal px-6 py-3.5 text-center font-mono text-sm font-medium uppercase tracking-wider text-ink transition-colors hover:bg-signal-soft"
             >
               Démarrer mon projet
-            </a>
-            <a
+            </MagneticLink>
+            <MagneticLink
               href="#contact"
-              className="rounded-sm border border-hairline px-6 py-3.5 text-center font-mono text-sm uppercase tracking-wider text-paper transition hover:border-blueprint-soft hover:text-blueprint-soft"
+              className="rounded-sm border border-hairline px-6 py-3.5 text-center font-mono text-sm uppercase tracking-wider text-paper transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
             >
               Réserver un appel — 2h
-            </a>
+            </MagneticLink>
           </div>
 
           <p className="fade-up mt-5 font-mono text-xs text-muted" style={{ animationDelay: "0.3s" }}>

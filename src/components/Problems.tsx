@@ -1,3 +1,5 @@
+import TiltCard from "@/components/TiltCard";
+
 const problems = [
   {
     icon: "🔍",
@@ -22,11 +24,11 @@ export default function Problems() {
       <div className="mx-auto max-w-6xl px-6 py-20">
         <div className="grid gap-px overflow-hidden rounded-sm border border-hairline bg-hairline sm:grid-cols-3">
           {problems.map((p) => (
-            <div key={p.title} className="bg-ink p-8">
+            <TiltCard key={p.title} max={5} className="bg-ink p-8">
               <span className="text-2xl">{p.icon}</span>
               <h3 className="mt-4 font-display text-lg font-semibold text-paper">{p.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">{p.body}</p>
-            </div>
+            </TiltCard>
           ))}
         </div>
         <p className="mt-10 text-center font-display text-xl text-paper sm:text-2xl">
