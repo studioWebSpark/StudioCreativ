@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 
 export default function MagneticLink({
   href,
@@ -35,16 +36,25 @@ export default function MagneticLink({
     el.style.transform = "translate(0, 0)";
   }
 
+  const sharedProps = {
+    ref,
+    onMouseMove,
+    onMouseLeave,
+    className: `inline-block transition-transform duration-200 ease-out ${className}`,
+  };
+
+  const isInternalRoute = href.startsWith("/") && !href.startsWith("//");
+
+  if (isInternalRoute) {
+    return (
+      <Link href={href} {...sharedProps}>
+        {children}
+      </Link>
+    );
+  }
+
   return (
-    <a
-      ref={ref}
-      href={href}
-      target={target}
-      rel={rel}
-      onMouseMove={onMouseMove}
-      onMouseLeave={onMouseLeave}
-      className={`inline-block transition-transform duration-200 ease-out ${className}`}
-    >
+    <a href={href} target={target} rel={rel} {...sharedProps}>
       {children}
     </a>
   );

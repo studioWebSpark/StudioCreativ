@@ -20,16 +20,16 @@ export default function FinalCta() {
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <MagneticLink
-            href="mailto:contact@studiocreativ.fr"
+            href="/contact"
             className="rounded-full bg-signal px-7 py-3.5 text-center font-display text-sm font-semibold text-ink transition-colors hover:bg-signal-soft"
           >
             Démarrer mon projet →
           </MagneticLink>
           <MagneticLink
-            href="mailto:contact@studiocreativ.fr?subject=R%C3%A9server%20un%20appel"
+            href="mailto:kircilm@gmail.com?subject=R%C3%A9server%20un%20appel"
             className="rounded-full border border-hairline px-7 py-3.5 text-center font-display text-sm font-semibold text-paper transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
           >
-            📞 Réserver un appel sous 2h
+            📞 Réserver un appel
           </MagneticLink>
         </div>
         <p className="mt-5 text-xs text-muted">

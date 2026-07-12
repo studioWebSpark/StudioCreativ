@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Realisations() {
   return (
     <section id="realisations" className="border-b border-hairline">
@@ -56,6 +58,12 @@ export default function Realisations() {
               </div>
             </div>
           </div>
+        </div>
+
+        <div className="mt-10 text-center">
+          <Link href="/realisations" className="text-sm font-semibold text-signal hover:text-blueprint-soft">
+            Voir toutes les réalisations →
+          </Link>
         </div>
       </div>
     </section>

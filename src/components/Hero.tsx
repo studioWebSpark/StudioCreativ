@@ -42,16 +42,16 @@ export default function Hero() {
           style={{ animationDelay: "0.24s" }}
         >
           <MagneticLink
-            href="#contact"
+            href="/contact"
             className="rounded-full bg-signal px-7 py-3.5 text-center font-display text-sm font-semibold text-ink transition-colors hover:bg-signal-soft"
           >
             Démarrer mon projet
           </MagneticLink>
           <MagneticLink
-            href="#contact"
+            href="mailto:kircilm@gmail.com?subject=R%C3%A9server%20un%20appel"
             className="rounded-full border border-hairline bg-panel/60 px-7 py-3.5 text-center font-display text-sm font-semibold text-paper backdrop-blur transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
           >
-            Réserver un appel — 2h
+            Réserver un appel
           </MagneticLink>
         </div>
 

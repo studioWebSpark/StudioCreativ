@@ -1,4 +1,3 @@
-import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import JourneyMap from "@/components/JourneyMap";
 import Problems from "@/components/Problems";
@@ -10,47 +9,60 @@ import Comparison from "@/components/Comparison";
 import Realisations from "@/components/Realisations";
 import Faq from "@/components/Faq";
 import FinalCta from "@/components/FinalCta";
-import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
+import { faqs } from "@/data/faqs";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
 
 export default function Home() {
   return (
     <>
-      <Header />
-      <main className="flex-1">
-        <Hero />
-        <Reveal>
-          <JourneyMap />
-        </Reveal>
-        <Reveal>
-          <Problems />
-        </Reveal>
-        <Reveal>
-          <WorksForYou />
-        </Reveal>
-        <Reveal>
-          <Pricing />
-        </Reveal>
-        <Reveal>
-          <WhatYouPay />
-        </Reveal>
-        <Reveal>
-          <Steps />
-        </Reveal>
-        <Reveal>
-          <Comparison />
-        </Reveal>
-        <Reveal>
-          <Realisations />
-        </Reveal>
-        <Reveal>
-          <Faq />
-        </Reveal>
-        <Reveal>
-          <FinalCta />
-        </Reveal>
-      </main>
-      <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <Hero />
+      <Reveal>
+        <JourneyMap />
+      </Reveal>
+      <Reveal>
+        <Problems />
+      </Reveal>
+      <Reveal>
+        <WorksForYou />
+      </Reveal>
+      <Reveal>
+        <Pricing />
+      </Reveal>
+      <Reveal>
+        <WhatYouPay />
+      </Reveal>
+      <Reveal>
+        <Steps />
+      </Reveal>
+      <Reveal>
+        <Comparison />
+      </Reveal>
+      <Reveal>
+        <Realisations />
+      </Reveal>
+      <Reveal>
+        <Faq />
+      </Reveal>
+      <Reveal>
+        <FinalCta />
+      </Reveal>
     </>
   );
 }
