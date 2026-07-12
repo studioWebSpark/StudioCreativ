@@ -1,33 +1,28 @@
 const journey = [
   {
     n: "01",
-    label: "Découverte",
     title: "Vous cherchez un site pro sur Google",
     body: "80% des clients regardent en ligne avant d'appeler un artisan.",
   },
   {
     n: "02",
-    label: "Compréhension",
     title: "Vous comprenez l'offre en quelques secondes",
     body: "Prix clair, délai clair, aucune surprise cachée.",
   },
   {
     n: "03",
-    label: "Confiance",
     title: "Vous vérifiez que c'est sérieux",
     body: "Des réalisations concrètes, un vrai avis client.",
   },
   {
     n: "04",
-    label: "Décision",
     title: "Vous comparez avant de choisir",
     body: "Face à une agence, WordPress ou Wix — en toute transparence.",
   },
   {
     n: "05",
-    label: "Action",
     title: "Vous passez à l'action",
-    body: "Formulaire, appel ou message — comme vous préférez.",
+    body: "Formulaire ou email — réponse sous 24h.",
     final: true,
   },
 ];
@@ -55,20 +50,15 @@ export default function JourneyMap() {
                 step.final ? "border border-signal bg-panel-2" : ""
               }`}
             >
-              <div className="flex items-center gap-2">
-                <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border text-xs font-semibold ${
-                    step.final
-                      ? "border-signal bg-signal text-ink"
-                      : "border-hairline bg-ink text-signal"
-                  }`}
-                >
-                  {step.n}
-                </span>
-                <span className="text-xs font-semibold uppercase tracking-widest text-muted">
-                  {step.label}
-                </span>
-              </div>
+              <span
+                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border text-xs font-semibold ${
+                  step.final
+                    ? "border-signal bg-signal text-ink"
+                    : "border-hairline bg-ink text-signal"
+                }`}
+              >
+                {step.n}
+              </span>
               <h3 className="mt-4 font-display text-base font-semibold text-paper">{step.title}</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted">{step.body}</p>
             </div>
@@ -76,7 +66,7 @@ export default function JourneyMap() {
         </div>
 
         <p className="mt-10 text-center text-sm text-muted">
-          Présents à chaque étape&nbsp;: formulaire de contact, appel direct et WhatsApp.
+          Présents à chaque étape&nbsp;: formulaire de contact et email — réponse sous 24h.
         </p>
       </div>
     </section>

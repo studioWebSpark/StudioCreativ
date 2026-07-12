@@ -52,10 +52,10 @@ export default function Home() {
         <Steps />
       </Reveal>
       <Reveal>
-        <Comparison />
+        <Realisations />
       </Reveal>
       <Reveal>
-        <Realisations />
+        <Comparison />
       </Reveal>
       <Reveal>
         <Faq />

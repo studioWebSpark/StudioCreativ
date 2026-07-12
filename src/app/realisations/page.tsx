@@ -53,7 +53,17 @@ export default function RealisationsPage() {
                     </p>
                     <p className="mt-4 text-sm leading-relaxed text-muted">{r.description}</p>
 
-                    <div className="mt-6 rounded-xl border border-hairline bg-ink/40 p-5">
+                    <div className="mt-4 flex items-start gap-2.5 rounded-xl border border-signal/30 bg-signal/[0.06] p-4">
+                      <span className="mt-0.5 text-signal" aria-hidden="true">
+                        ✓
+                      </span>
+                      <p className="text-sm leading-relaxed text-paper">
+                        <span className="font-semibold">Résultat&nbsp;: </span>
+                        {r.resultats}
+                      </p>
+                    </div>
+
+                    <div className="mt-4 rounded-xl border border-hairline bg-ink/40 p-5">
                       <div className="flex gap-1 text-signal" aria-hidden="true">
                         {Array.from({ length: r.note }).map((_, i) => (
                           <span key={i}>★</span>

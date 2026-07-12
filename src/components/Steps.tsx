@@ -40,8 +40,7 @@ export default function Steps() {
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-hairline bg-panel text-xl">
                 {s.icon}
               </div>
-              <span className="mt-4 block text-sm font-semibold text-signal">{s.n}</span>
-              <h3 className="mt-1 font-display text-lg font-semibold text-paper">{s.title}</h3>
+              <h3 className="mt-4 font-display text-lg font-semibold text-paper">{s.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">{s.body}</p>
             </div>
           ))}
