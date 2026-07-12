@@ -24,7 +24,7 @@ export default function CookiesPage() {
       <div>
         <h2>Exercer vos droits</h2>
         <p>
-          Pour toute question ou pour exercer vos droits RGPD (accès, rectification, suppression) : <a href="mailto:kircilm@gmail.com">kircilm@gmail.com</a>
+          Pour toute question ou pour exercer vos droits RGPD (accès, rectification, suppression) : <a href="mailto:studiocreativmk@gmail.com">studiocreativmk@gmail.com</a>
         </p>
       </div>
     </LegalLayout>

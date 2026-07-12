@@ -48,7 +48,7 @@ export default function Hero() {
             Démarrer mon projet
           </MagneticLink>
           <MagneticLink
-            href="mailto:kircilm@gmail.com?subject=Demande%20d%27informations"
+            href="mailto:studiocreativmk@gmail.com?subject=Demande%20d%27informations"
             className="rounded-full border border-hairline bg-panel/60 px-7 py-3.5 text-center font-display text-sm font-semibold text-paper backdrop-blur transition-colors hover:border-blueprint-soft hover:text-blueprint-soft"
           >
             Écrire un message

@@ -18,7 +18,7 @@ export default function MentionsLegalesPage() {
           <br />
           SIRET : 904 761 319 00022
           <br />
-          Email : <a href="mailto:kircilm@gmail.com">kircilm@gmail.com</a>
+          Email : <a href="mailto:studiocreativmk@gmail.com">studiocreativmk@gmail.com</a>
           <br />
           TVA : non applicable — Art. 293 B du CGI
         </p>

@@ -35,7 +35,7 @@ const jsonLd = {
   description:
     "Création de sites web professionnels pour artisans et commerçants, livrés en 7 jours, hébergement et SEO inclus.",
   url: "https://studiocreativ.fr",
-  email: "kircilm@gmail.com",
+  email: "studiocreativmk@gmail.com",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Rue des Records",

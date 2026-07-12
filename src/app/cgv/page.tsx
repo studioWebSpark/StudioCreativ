@@ -69,7 +69,7 @@ export default function CgvPage() {
       <div>
         <h2>10. Données personnelles</h2>
         <p>
-          Traitement conforme au RGPD. Données utilisées uniquement pour l&apos;exécution des prestations. Droit d&apos;accès, rectification et suppression : <a href="mailto:kircilm@gmail.com">kircilm@gmail.com</a>
+          Traitement conforme au RGPD. Données utilisées uniquement pour l&apos;exécution des prestations. Droit d&apos;accès, rectification et suppression : <a href="mailto:studiocreativmk@gmail.com">studiocreativmk@gmail.com</a>
         </p>
       </div>
       <div>

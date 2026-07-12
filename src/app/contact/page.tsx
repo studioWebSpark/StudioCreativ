@@ -23,10 +23,10 @@ export default function ContactPage() {
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3 text-sm">
           <a
-            href="mailto:kircilm@gmail.com"
+            href="mailto:studiocreativmk@gmail.com"
             className="rounded-full border border-hairline px-4 py-2 font-medium text-paper transition hover:border-blueprint-soft hover:text-blueprint-soft"
           >
-            ✉️ kircilm@gmail.com
+            ✉️ studiocreativmk@gmail.com
           </a>
         </div>
 

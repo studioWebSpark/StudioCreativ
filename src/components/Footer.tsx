@@ -6,8 +6,8 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-xs text-muted sm:flex-row">
         <p>© {new Date().getFullYear()} StudioCreativ — Kircil Mesut, EI. Le code vous appartient.</p>
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          <a href="mailto:kircilm@gmail.com" className="transition hover:text-paper">
-            kircilm@gmail.com
+          <a href="mailto:studiocreativmk@gmail.com" className="transition hover:text-paper">
+            studiocreativmk@gmail.com
           </a>
           <Link href="/mentions-legales" className="transition hover:text-paper">
             Mentions légales

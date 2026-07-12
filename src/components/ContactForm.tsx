@@ -33,7 +33,7 @@ export default function ContactForm() {
       `${besoin}`,
     ].join("\n");
 
-    const mailto = `mailto:kircilm@gmail.com?subject=${encodeURIComponent(
+    const mailto = `mailto:studiocreativmk@gmail.com?subject=${encodeURIComponent(
       `Nouvelle demande — ${prenom} ${nom}`
     )}&body=${encodeURIComponent(body)}`;
 
@@ -51,7 +51,7 @@ export default function ContactForm() {
           Votre client mail va s&apos;ouvrir
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-muted">
-          Un message pré-rempli avec vos informations est prêt à être envoyé à kircilm@gmail.com. Si rien ne s&apos;ouvre, écrivez-moi directement à cette adresse — je réponds sous 24h.
+          Un message pré-rempli avec vos informations est prêt à être envoyé à studiocreativmk@gmail.com. Si rien ne s&apos;ouvre, écrivez-moi directement à cette adresse — je réponds sous 24h.
         </p>
         <button
           type="button"
