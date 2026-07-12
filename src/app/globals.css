@@ -1,26 +1,124 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-ink: #0a0d12;
+  --color-panel: #11151d;
+  --color-panel-2: #171c26;
+  --color-blueprint: #3d6bff;
+  --color-blueprint-soft: #7a97ff;
+  --color-blueprint-dim: #1e2c5c;
+  --color-signal: #ff7a33;
+  --color-signal-soft: #ffa066;
+  --color-paper: #edf0f5;
+  --color-muted: #8891a3;
+  --color-hairline: rgba(237, 240, 245, 0.09);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-ink: var(--color-ink);
+  --color-panel: var(--color-panel);
+  --color-panel-2: var(--color-panel-2);
+  --color-blueprint: var(--color-blueprint);
+  --color-blueprint-soft: var(--color-blueprint-soft);
+  --color-blueprint-dim: var(--color-blueprint-dim);
+  --color-signal: var(--color-signal);
+  --color-signal-soft: var(--color-signal-soft);
+  --color-paper: var(--color-paper);
+  --color-muted: var(--color-muted);
+  --color-hairline: var(--color-hairline);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 3px;
+}
+
+/* Drafting-paper grid, used as a background layer */
+.blueprint-grid {
+  background-image:
+    linear-gradient(var(--color-hairline) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-hairline) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.blueprint-grid-fine {
+  background-image:
+    linear-gradient(rgba(237, 240, 245, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(237, 240, 245, 0.04) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+/* Self-drawing trace line, used on hero frame */
+.trace-path {
+  stroke-dasharray: 2000;
+  stroke-dashoffset: 2000;
+  animation: draw 2.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.trace-path-delay {
+  animation-delay: 0.3s;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pulse-dot {
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trace-path,
+  .fade-up,
+  .pulse-dot {
+    animation: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+    transform: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
 }
