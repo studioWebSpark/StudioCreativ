@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-ink: #0a0d12;
-  --color-panel: #11151d;
-  --color-panel-2: #171c26;
-  --color-blueprint: #3d6bff;
-  --color-blueprint-soft: #7a97ff;
-  --color-blueprint-dim: #1e2c5c;
-  --color-signal: #ff7a33;
-  --color-signal-soft: #ffa066;
-  --color-paper: #edf0f5;
-  --color-muted: #8891a3;
-  --color-hairline: rgba(237, 240, 245, 0.09);
+  --color-ink: #191510;
+  --color-panel: #221c16;
+  --color-panel-2: #2b241c;
+  --color-blueprint: #d97757;
+  --color-blueprint-soft: #e8a184;
+  --color-blueprint-dim: #5a3626;
+  --color-signal: #f0b429;
+  --color-signal-soft: #f5c85c;
+  --color-paper: #f5f1ea;
+  --color-muted: #a89a89;
+  --color-hairline: rgba(245, 241, 234, 0.1);
 }
 
 @theme inline {
@@ -57,8 +57,8 @@ body {
 
 .blueprint-grid-fine {
   background-image:
-    linear-gradient(rgba(237, 240, 245, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(237, 240, 245, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(245, 241, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 241, 234, 0.045) 1px, transparent 1px);
   background-size: 8px 8px;
 }
 
@@ -150,7 +150,7 @@ body.custom-cursor-active .custom-cursor-layer {
   inset: 0;
   background: radial-gradient(
     360px circle at var(--gx, 50%) var(--gy, 50%),
-    rgba(61, 107, 255, 0.1),
+    rgba(217, 119, 87, 0.12),
     transparent 70%
   );
   transition: opacity 0.3s ease;
@@ -162,7 +162,7 @@ body.custom-cursor-active .custom-cursor-layer {
   right: 0;
   top: 0;
   height: 1px;
-  background: rgba(122, 151, 255, 0.16);
+  background: rgba(232, 161, 132, 0.18);
   will-change: transform;
 }
 
@@ -172,7 +172,7 @@ body.custom-cursor-active .custom-cursor-layer {
   bottom: 0;
   left: 0;
   width: 1px;
-  background: rgba(122, 151, 255, 0.16);
+  background: rgba(232, 161, 132, 0.18);
   will-change: transform;
 }
 

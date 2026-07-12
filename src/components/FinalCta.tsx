@@ -8,7 +8,7 @@ export default function FinalCta() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse 70% 60% at 50% 100%, rgba(255,122,51,0.14), transparent 65%)",
+            "radial-gradient(ellipse 70% 60% at 50% 100%, rgba(240,180,41,0.16), transparent 65%)",
         }}
         aria-hidden="true"
       />
