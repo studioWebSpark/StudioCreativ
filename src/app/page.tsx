@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import JourneyMap from "@/components/JourneyMap";
 import Problems from "@/components/Problems";
 import WorksForYou from "@/components/WorksForYou";
 import Pricing from "@/components/Pricing";
@@ -18,6 +19,9 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <Reveal>
+          <JourneyMap />
+        </Reveal>
         <Reveal>
           <Problems />
         </Reveal>
